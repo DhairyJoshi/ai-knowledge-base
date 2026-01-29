@@ -1,0 +1,16 @@
+Software Installation Guide
+
+1. Approved Software Center
+- Use "Company Portal" or "Software Center" app on your PC.
+- No admin rights required for these apps.
+- Includes: Chrome, Adobe Reader, Office 365, Zoom.
+
+2. Requesting New Software
+- Submit a ticket via Service Desk.
+- Approval required from Department Manager.
+- Licensing costs charged to your cost center.
+
+3. Admin Rights
+- Regular users do not have Admin rights to prevent malware.
+- If you need to install drivers or unauthorized software, request a temporary Admin Token (TAT).
+- Unauthorized software (Cracked games, Torrent clients) is strictly prohibited.

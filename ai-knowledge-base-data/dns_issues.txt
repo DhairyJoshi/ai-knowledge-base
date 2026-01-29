@@ -1,0 +1,23 @@
+DNS Resolution Issues
+
+Symptoms:
+- Browser says "DNS_PROBE_FINISHED_NXDOMAIN".
+- Can ping IP addresses (e.g. 8.8.8.8) but not websites (google.com).
+
+Fixes:
+
+1. Flush DNS Cache
+   Command: `ipconfig /flushdns`
+
+2. Change DNS Servers
+   - Settings > Network > Wi-Fi/Ethernet > Edit DNS assignment.
+   - Set Manual:
+     - IPv4 Google: 8.8.8.8 / 8.8.4.4
+     - IPv4 Cloudflare: 1.1.1.1 / 1.0.0.1
+   
+3. Restart DNS Client Service
+   - Services.msc > DNS Client > Restart (If grayed out, reboot PC).
+
+4. Register DNS
+   Command: `ipconfig /registerdns`
+   (Requires Admin rights).

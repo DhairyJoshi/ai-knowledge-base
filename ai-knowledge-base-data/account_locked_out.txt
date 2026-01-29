@@ -1,0 +1,16 @@
+Account Locked Out - Procedure
+
+Symptoms:
+- Error message: " Referenced account is currently locked out and may not be logged on to."
+- Unable to access email or VPN.
+
+Causes:
+- Entered wrong password 3 times.
+- Old password saved on a mobile device or tablet trying to auto-sync.
+- Old credentials stored in Windows Credential Manager.
+
+Resolution:
+1. Wait 30 minutes for auto-unlock.
+2. Call IT Helpdesk to unlock immediately.
+3. Check all devices (phones, tablets) and update password in settings.
+4. Clear cached credentials if issue persists after unlock.

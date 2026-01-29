@@ -1,0 +1,107 @@
+Title: Common AWS CLI Commands for IT Operations
+Category: Cloud / AWS
+Affected Systems: AWS EC2, S3, IAM, CloudWatch
+Last Updated: 2024-11-01
+
+Problem:
+IT administrators and cloud engineers often need quick access to commonly used AWS CLI commands for managing infrastructure, monitoring resources, and troubleshooting issues.
+
+Symptoms:
+- Difficulty managing AWS resources via the AWS Console
+- Need for automation and scripting
+- Slow manual cloud operations
+- Errors due to incorrect CLI usage
+
+Possible Causes:
+- Lack of familiarity with AWS CLI syntax
+- Incorrect AWS credentials configuration
+- Missing IAM permissions
+- Incorrect AWS region settings
+
+Resolution Steps:
+
+AWS CLI Setup:
+1. Install AWS CLI:
+   aws --version
+
+2. Configure AWS credentials:
+   aws configure
+
+   Required inputs:
+   - AWS Access Key ID
+   - AWS Secret Access Key
+   - Default region
+   - Output format
+
+--------------------------------------------------
+
+EC2 Commands:
+1. List all EC2 instances:
+   aws ec2 describe-instances
+
+2. Start an EC2 instance:
+   aws ec2 start-instances --instance-ids i-xxxxxxxxxxxx
+
+3. Stop an EC2 instance:
+   aws ec2 stop-instances --instance-ids i-xxxxxxxxxxxx
+
+4. Check EC2 instance status:
+   aws ec2 describe-instance-status
+
+--------------------------------------------------
+
+S3 Commands:
+1. List all S3 buckets:
+   aws s3 ls
+
+2. Create a new S3 bucket:
+   aws s3 mb s3://bucket-name
+
+3. Upload a file to S3:
+   aws s3 cp file.txt s3://bucket-name/
+
+4. Download a file from S3:
+   aws s3 cp s3://bucket-name/file.txt .
+
+5. Sync a local folder to S3:
+   aws s3 sync ./local-folder s3://bucket-name/
+
+--------------------------------------------------
+
+IAM Commands:
+1. List IAM users:
+   aws iam list-users
+
+2. Create a new IAM user:
+   aws iam create-user --user-name username
+
+3. Attach policy to user:
+   aws iam attach-user-policy \
+   --user-name username \
+   --policy-arn arn:aws:iam::aws:policy/AmazonS3ReadOnlyAccess
+
+--------------------------------------------------
+
+CloudWatch Commands:
+1. List CloudWatch alarms:
+   aws cloudwatch describe-alarms
+
+2. Get EC2 CPU utilization metrics:
+   aws cloudwatch get-metric-statistics \
+   --metric-name CPUUtilization \
+   --namespace AWS/EC2 \
+   --statistics Average \
+   --period 300 \
+   --start-time 2024-01-01T00:00:00Z \
+   --end-time 2024-01-01T01:00:00Z
+
+--------------------------------------------------
+
+Common Troubleshooting Tips:
+- Ensure AWS credentials are correctly configured.
+- Verify IAM permissions for the executed command.
+- Check the configured AWS region.
+- Use --debug flag for detailed CLI output.
+
+Additional Notes:
+AWS CLI is commonly used in automation scripts, CI/CD pipelines, and server administration tasks. Proper IAM permissions and secure credential management are critical when using AWS CLI in production environments.

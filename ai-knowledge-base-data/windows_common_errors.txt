@@ -1,0 +1,21 @@
+Windows Common Errors & Solutions
+
+1. Blue Screen of Death (BSOD)
+- CRITICAL_PROCESS_DIED: Often corruption. Run `sfc /scannow`.
+- IRQL_NOT_LESS_OR_EQUAL: Driver issue. Update GPU/Chipset drivers.
+- MEMORY_MANAGEMENT: RAM fault. Run Windows Memory Diagnostic.
+
+2. Windows Update Failures (0x80070057)
+- Stop Windows Update service.
+- Rename C:\Windows\SoftwareDistribution to SoftwareDistribution.old.
+- Start service.
+- Check for updates again.
+
+3. Slow Startup
+- Check Startup Apps in Task Manager. Disable High impact apps like Steam, Spotify, etc.
+- Disable Fast Startup in Power Options if updates are not installing correctly.
+
+4. Profile Service Failed the Logon
+- Corrupt User Profile.
+- Fix involves Registry editing (HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\ProfileList).
+- Boot into Safe Mode to fix.

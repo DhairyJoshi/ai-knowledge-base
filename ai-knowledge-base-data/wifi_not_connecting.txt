@@ -1,0 +1,36 @@
+# Wi-Fi Connectivity Troubleshooting
+
+## Problem Description
+User is unable to connect to Wi-Fi, sees "No Networks Found", or experiences slow speeds.
+
+## Troubleshooting Scenarios
+
+### Scenario 1: "Can't connect to this network"
+**Solution:**
+1. Click **Forget** on the network name in Wi-Fi settings.
+2. Re-select the network and enter the password again.
+3. Toggle Wi-Fi off and back on.
+
+### Scenario 2: No Networks Found
+**Solution:**
+1. Check the physical Wi-Fi switch or Fn key on your laptop.
+2. Ensure **Airplane Mode** is turned OFF.
+3. Run the Windows Network Troubleshooter:
+   - Right-click the Wi-Fi icon in the taskbar.
+   - Select **Troubleshoot problems**.
+
+### Scenario 3: Driver Issues
+**Symptoms:** Wi-Fi adapter is missing or has a yellow warning icon in Device Manager.
+**Solution:**
+1. Open **Device Manager**.
+2. Expand **Network adapters**.
+3. Right-click your Wireless Adapter and select **Update driver**.
+4. If that fails, select **Uninstall device** and restart your computer. Windows will attempting to reinstall the driver automatically.
+
+### Scenario 4: IP Address Configuration
+**Symptoms:** Connected but "No Internet". IP address starts with 169.254.x.x.
+**Solution:**
+1. Open Command Prompt (CMD).
+2. Type `ipconfig /release` and press Enter.
+3. Type `ipconfig /renew` and press Enter.
+4. If this persists, reboot your router/access point.

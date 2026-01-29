@@ -1,0 +1,129 @@
+Title: Common Linux Troubleshooting Commands for IT Support
+Category: Operating Systems / Linux
+Affected Systems: Ubuntu, CentOS, RHEL, Debian
+Last Updated: 2024-11-01
+
+Problem:
+Linux system administrators and IT support engineers frequently need to diagnose system issues related to performance, disk usage, processes, networking, and services.
+
+Symptoms:
+- System running slow
+- High CPU or memory usage
+- Disk space full
+- Network connectivity issues
+- Services not starting
+
+Possible Causes:
+- Excessive background processes
+- Memory leaks or misbehaving applications
+- Disk partitions running out of space
+- Network misconfiguration
+- Failed or stopped system services
+
+Resolution Steps:
+
+--------------------------------------------------
+System Information Commands:
+
+1. Check system uptime:
+   uptime
+
+2. View OS and kernel version:
+   uname -a
+
+3. Check CPU architecture:
+   lscpu
+
+--------------------------------------------------
+Process & Performance Monitoring:
+
+1. View running processes:
+   ps aux
+
+2. Real-time system monitoring:
+   top
+
+3. Enhanced monitoring (if installed):
+   htop
+
+4. Check memory usage:
+   free -h
+
+--------------------------------------------------
+Disk Usage & Storage:
+
+1. Check disk usage:
+   df -h
+
+2. Check directory size:
+   du -sh /path/to/directory
+
+3. Find large files:
+   find / -type f -size +500M
+
+--------------------------------------------------
+Network Troubleshooting:
+
+1. Check network interfaces:
+   ip a
+
+2. Test connectivity:
+   ping google.com
+
+3. Check open ports:
+   netstat -tulnp
+
+4. Check DNS resolution:
+   nslookup google.com
+
+--------------------------------------------------
+Service Management (systemd):
+
+1. Check service status:
+   systemctl status service-name
+
+2. Start a service:
+   systemctl start service-name
+
+3. Stop a service:
+   systemctl stop service-name
+
+4. Enable service on boot:
+   systemctl enable service-name
+
+--------------------------------------------------
+Log Analysis:
+
+1. View system logs:
+   journalctl
+
+2. View logs for a specific service:
+   journalctl -u service-name
+
+3. View recent errors:
+   journalctl -p err
+
+--------------------------------------------------
+User & Permission Management:
+
+1. List logged-in users:
+   who
+
+2. Check file permissions:
+   ls -l filename
+
+3. Change file ownership:
+   chown user:group filename
+
+4. Change file permissions:
+   chmod 755 filename
+
+--------------------------------------------------
+Common Troubleshooting Tips:
+- Always verify system resource usage before restarting services.
+- Check logs before making configuration changes.
+- Ensure sufficient disk space is available.
+- Avoid running commands as root unless required.
+
+Additional Notes:
+Linux commands are fundamental for server administration, cloud infrastructure management, and DevOps workflows. Proper use of monitoring and logging commands can prevent downtime and system failures.

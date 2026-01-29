@@ -1,0 +1,28 @@
+MacOS Wi-Fi Troubleshooting
+
+Issue: Wi-Fi connected but no internet, or frequent drops.
+
+Fix 1: Renew DHCP Lease
+1. System Preferences > Network > Wi-Fi > Advanced.
+2. TCP/IP tab.
+3. Click "Renew DHCP Lease".
+
+Fix 2: Forget Network
+1. System Preferences > Network > Wi-Fi > Advanced.
+2. Select network name, click (-) minus button.
+3. Apply. Rejoin network and enter password.
+
+Fix 3: Delete Configuration Files (Advanced)
+1. Turn off Wi-Fi.
+2. Go to /Library/Preferences/SystemConfiguration/
+3. Delete or backup:
+   - com.apple.airport.preferences.plist
+   - com.apple.network.identification.plist
+   - NetworkInterfaces.plist
+   - preferences.plist
+4. Reboot Mac.
+
+Fix 4: Create New Location
+1. Network Preferences > Location (top dropdown).
+2. Edit Locations > + > Name it "Home" or "Work".
+3. Apply. This resets network adapters for that profile.

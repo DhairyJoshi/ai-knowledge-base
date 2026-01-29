@@ -1,0 +1,28 @@
+Teams Login Issues & Fixes
+
+1. "We're sorry—we've run into an issue" Loop
+- Cause: Corrupt cache in AppData.
+- Fix:
+  1. Quit Teams completely (Right click tray icon > Quit).
+  2. Open Explorer, go to %appdata%\Microsoft\Teams.
+  3. Delete contents of:
+     - blob_storage
+     - cache
+     - databases
+     - GPUCache
+     - IndexedDB
+     - Local Storage
+     - tmp
+  4. Restart Teams.
+
+2. Login loops asking for password repeatedly
+- Cause: Windows Credential Manager conflict.
+- Fix:
+  1. Open Credential Manager.
+  2. Go to Windows Credentials.
+  3. Remove any entries starting with "msteams_adal".
+  4. Restart PC.
+
+3. Desktop app white screen
+- Try disabling GPU hardware acceleration in settings (if accessible).
+- Or reinstall Teams.

@@ -1,0 +1,17 @@
+VPN Setup Guide for Windows 10/11
+
+1. Open 'Settings' > 'Network & Internet' > 'VPN'.
+2. Click 'Add a VPN connection'.
+3. For 'VPN Provider', select 'Windows (built-in)'.
+4. Connection Name: Corporate VPN
+5. Server Name or Address: vpn.company.com
+6. VPN Type: L2TP/IPsec with Pre-shared Key (PSK).
+   - PSK: CompanySecretKey2024
+7. Type of sign-in info: User name and password.
+8. Click 'Save'.
+
+To Connect:
+1. Click the Network icon in the taskbar.
+2. Select 'Corporate VPN'.
+3. Click 'Connect'.
+4. Enter your AD credentials when prompted.

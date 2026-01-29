@@ -1,0 +1,47 @@
+# VPN Troubleshooting Guide
+
+## Problem Description
+Users are unable to connect to the corporate VPN or experience frequent disconnections.
+
+## Common Error Codes
+
+### Error 691: Access Denied
+**Cause:** 
+- Incorrect username or password.
+- Account is locked due to multiple failed attempts.
+- Expired password.
+
+**Solution:**
+1. Verify that your username and password are correct.
+2. Check if CAPS LOCK is on.
+3. If your account is locked, wait 15 minutes or contact the Service Desk for an unlock.
+4. If your password has expired, reset it via the self-service portal.
+
+### Error 800 or 809: Network Connection Failed
+**Cause:**
+- Firewall blocking VPN traffic.
+- Unstable internet connection.
+- UDP ports blocked.
+
+**Solution:**
+1. Check your internet connection stability.
+2. Reboot your home router/modem.
+3. Temporarily disable local antivirus/firewall software to test connection.
+4. Ensure UDP ports 500 and 4500 are allowed on your network.
+
+### Error 789: Security Layer Negotiation Failed
+**Cause:**
+- Pre-Shared Key (PSK) mismatch.
+- L2TP service issues on the client machine.
+
+**Solution:**
+1. Re-enter the Pre-Shared Key in your VPN adapter settings.
+2. Open **Services.msc** (Run as Admin).
+3. Restart the **IKE and AuthIP IPsec Keying Modules** service.
+
+## General Connectivity Fixes
+If you see "The remote connection was not made because the attempted VPN tunnels failed":
+1. Open Command Prompt as Administrator.
+2. Run: `ipconfig /flushdns`
+3. Run: `ipconfig /release`
+4. Run: `ipconfig /renew`

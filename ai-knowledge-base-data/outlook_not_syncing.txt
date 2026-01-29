@@ -1,0 +1,32 @@
+# Outlook Not Syncing / Connection Issues
+
+## Problem Description
+Outlook displays "Disconnected", "Trying to Connect", or fails to receive new emails.
+
+## Common Fixes
+
+### 1. Check Internet Connection
+Ensure you can browse the web. Outlook requires an active connection to Exchange/Office 365.
+
+### 2. Disable "Work Offline"
+1. Go to the **Send/Receive** tab in the top ribbon.
+2. Ensure the **Work Offline** button is not highlighted.
+3. If it is, click it to reconnect.
+
+### 3. Clear Outlook Cache (OST File)
+Sometimes the local data file becomes corrupt.
+1. Close Outlook.
+2. Navigate to: `C:\Users\%USERNAME%\AppData\Local\Microsoft\Outlook`
+3. Delete or rename the `.ost` file associated with your email account.
+4. Restart Outlook. It will recreate the file and download emails again.
+
+### 4. Repair Office Installation
+1. Open **Control Panel** > **Programs and Features**.
+2. Right-click **Microsoft 365 Apps for Enterprise** (or your Office version).
+3. Select **Change**.
+4. Choose **Quick Repair** (faster) or **Online Repair** (more thorough).
+
+### 5. Check Add-ins
+1. File > Options > Add-ins.
+2. At the bottom, set Manage: **COM Add-ins** and click **Go**.
+3. Uncheck suspicious add-ins and restart Outlook.

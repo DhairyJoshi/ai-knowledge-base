@@ -1,0 +1,21 @@
+Ticket ID: 10234
+Date: 2024-03-15
+Subject: Laptop Extremely Slow / Freezing
+
+Description:
+User (John Smith) reports that his laptop takes 15 minutes to boot and applications freeze constantly.
+
+Steps Taken:
+1. Remote session established.
+2. Checked Task Manager. Disk usage at 100% constantly.
+3. RAM usage normal (8GB / 16GB).
+4. Ran CrystalDiskInfo. Hard Drive health is "Caution" (Reallocated Sectors Count).
+5. Checked Event Viewer. Found "disk" errors.
+
+Resolution:
+- Diagnosed failing HDD.
+- Scheduled hardware replacement for 2024-03-18.
+- Upgrading to 512GB SSD.
+- User advised to backup critical files to OneDrive immediately.
+
+Status: Closed (Hardware Ordered).
